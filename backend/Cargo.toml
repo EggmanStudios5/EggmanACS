@@ -3,7 +3,7 @@ name = "eggman-access-backend"
 version = "0.1.0"
 edition = "2021"
 description = "Eggman Access - Self-hosted modular RFID/NFC access, attendance, and occupancy backend"
-license = "MIT"
+license = "AGPL-3.0-or-later"
 
 [dependencies]
 axum = { version = "0.8", features = ["ws", "macros"] }

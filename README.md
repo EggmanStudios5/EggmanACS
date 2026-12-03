@@ -335,3 +335,9 @@ Because the firmware uses the [`ICardReader`](firmware/src/readers/card_reader.h
 | Resistance to casual UID cloning | None (plaintext UID) | High (AES-128 mutual auth / dynamic CMAC) |
 | Replay protection | None | Cryptographic counter / random nonce |
 | Best fit | Attendance, canteen, occupancy, makerspace check-in | Exterior doors, labs, server rooms |
+
+---
+
+## License
+
+Eggman Access is licensed under the **GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)** — see [`LICENSE`](LICENSE) for the full text.
