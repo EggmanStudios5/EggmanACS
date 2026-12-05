@@ -1,0 +1,13 @@
+# Public domain (automatic Let's Encrypt HTTPS + WebSocket support)
+access.example.org {
+    reverse_proxy 127.0.0.1:8000
+}
+
+# Isolated LAN deployment (comment out the block above and uncomment below):
+# Export Caddy's local root CA certificate into the ESP reader's captive portal
+# so readers verify TLS without enabling insecure mode.
+#
+# access.lan {
+#     tls internal
+#     reverse_proxy 127.0.0.1:8000
+# }

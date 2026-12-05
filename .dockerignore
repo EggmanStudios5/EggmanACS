@@ -4,6 +4,11 @@ backend/.env
 frontend/node_modules
 frontend/dist
 firmware
+docs
+deploy
+scripts
+.env
+.env.example
 .git
 *.db
 *.db-wal

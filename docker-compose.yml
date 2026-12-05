@@ -6,19 +6,19 @@ services:
     container_name: eggman-access
     restart: unless-stopped
     ports:
-      - "8000:8080"
+      - "${EGGMAN_BIND_HOST:-0.0.0.0}:${EGGMAN_PORT:-8000}:8080"
     volumes:
       - eggman_data:/data
     environment:
       BIND_ADDR: "0.0.0.0:8080"
       DATABASE_URL: "sqlite:/data/eggman-access.db"
-      RUST_LOG: "info"
-      # Set COOKIE_SECURE=true and TRUST_PROXY=true when serving behind HTTPS reverse proxy (Caddy/Nginx)
-      COOKIE_SECURE: "false"
-      TRUST_PROXY: "false"
+      RUST_LOG: "${RUST_LOG:-info}"
+      # Set COOKIE_SECURE=true and TRUST_PROXY=true in .env when serving behind HTTPS reverse proxy (Caddy/Nginx)
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+      TRUST_PROXY: "${TRUST_PROXY:-false}"
       # Optional headless bootstrap for first-run admin creation:
-      # BOOTSTRAP_ADMIN_USER: "admin"
-      # BOOTSTRAP_ADMIN_PASS: "change-this-password-1234"
+      # BOOTSTRAP_ADMIN_USER: "${BOOTSTRAP_ADMIN_USER:-admin}"
+      # BOOTSTRAP_ADMIN_PASS: "${BOOTSTRAP_ADMIN_PASS:-}"
 
 volumes:
   eggman_data:

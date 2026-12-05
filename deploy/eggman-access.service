@@ -1,0 +1,24 @@
+[Unit]
+Description=Eggman Access RFID/NFC Access, Attendance & Occupancy Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=eggman
+Group=eggman
+WorkingDirectory=/var/lib/eggman-access
+EnvironmentFile=-/etc/eggman-access/eggman-access.env
+Environment=BIND_ADDR=127.0.0.1:8000
+Environment=DATABASE_URL=sqlite:/var/lib/eggman-access/eggman-access.db
+Environment=RUST_LOG=info
+ExecStart=/usr/local/bin/eggman-access
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/eggman-access
+
+[Install]
+WantedBy=multi-user.target

@@ -2,6 +2,7 @@
 backend/target/
 
 # Local runtime data & secrets
+.env
 backend/data/
 backend/.env
 *.db
