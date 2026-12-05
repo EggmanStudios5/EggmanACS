@@ -1,8 +1,8 @@
-# Eggman Access
+# Self-hosted RFID/NFC door access control, attendance tracking, and live room occupancy with ESP32 & ESP8266
 
-**Eggman Access** is an open-source, self-hosted, modular RFID/NFC access control, attendance, and live occupancy platform built to run as a single Rust binary backed by SQLite with an embedded React UI and offline-first ESP32 / ESP8266 edge readers.
+Need to unlock doors, log attendance, or display live room capacity using inexpensive RC522/NFC card readers — without cloud subscriptions, proprietary panels, or reflashing firmware just to change Wi-Fi? **Eggman Access** is an open-source platform that runs as a single Rust binary (SQLite + web UI built in) paired with offline-first ESP32 / ESP8266 edge readers.
 
-Deploy it for a school canteen, makerspace, office, gym, or club — and white-label every label, custom member field, zone mode, and capacity rule from the web UI without editing source code.
+Deploy it for a makerspace, school canteen, office, gym, or club — and customize every label, custom member field, access schedule, and capacity threshold from the browser without editing source code.
 
 ---
 
